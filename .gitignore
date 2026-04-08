@@ -1,0 +1,73 @@
+# =========================
+# DEPENDENCIAS
+# =========================
+node_modules/
+
+# =========================
+# VARIABLES DE ENTORNO
+# =========================
+.env
+.env.*
+.env*.local
+
+# =========================
+# LOGS
+# =========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# BUILD / DIST
+# =========================
+dist/
+build/
+web-build/
+
+# =========================
+# EXPO / REACT NATIVE
+# =========================
+.expo/
+.expo-shared/
+expo-env.d.ts
+
+# =========================
+# METRO
+# =========================
+.metro-health-check*
+
+# =========================
+# NATIVE
+# =========================
+/ios
+/android
+.kotlin/
+
+# =========================
+# ARCHIVOS DEL SISTEMA
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# ARCHIVOS SENSIBLES
+# =========================
+*.pem
+*.key
+*.p8
+*.p12
+*.jks
+*.mobileprovision
+
+# =========================
+# TYPESCRIPT
+# =========================
+*.tsbuildinfo
+
+# =========================
+# OTROS
+# =========================
+*.orig.*
+app-example
